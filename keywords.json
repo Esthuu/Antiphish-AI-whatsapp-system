@@ -1,0 +1,7 @@
+[
+  {"word": "verify account", "severity": "high"},
+  {"word": "login", "severity": "high"},
+  {"word": "urgent", "severity": "high"},
+  {"word": "free gift", "severity": "medium"},
+  {"word": "click here", "severity": "medium"}
+]
